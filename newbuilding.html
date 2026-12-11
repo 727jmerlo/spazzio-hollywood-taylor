@@ -23,6 +23,7 @@ figcaption{font-size:12px;color:var(--mute);margin-top:5px}
 .nums div{background:#fff;padding:12px 14px}.nums b{display:block;font:600 22px 'Cormorant Garamond',serif}.nums span{font-size:12px;color:var(--mute)}
 .note{font-size:12px;color:var(--mute);margin-top:10px}
 footer{max-width:1180px;margin:auto;padding:0 20px 40px;font-size:12px;color:var(--mute)}
+.tbtn{font:500 11px Inter,sans-serif;border:1px solid var(--line);background:#fff;border-radius:20px;padding:3px 10px;margin-left:6px;color:var(--ink);cursor:pointer}
 </style></head><body>
 <header>
 <div class="brand">Spazzio Studio · CraneLuxe Realty</div>
@@ -45,8 +46,9 @@ footer{max-width:1180px;margin:auto;padding:0 20px 40px;font-size:12px;color:var
 <h2>Option C · Build on this lot alone</h2>
 <p class="lead">One 40 ft × 137 ft lot (5,452 sf). Three stories: covered parking at grade, two floors of apartments above.</p>
 <div class="shots">
-<figure><img src="img/C_street.jpg" alt="Option C from Taylor St"><figcaption>From Taylor St</figcaption></figure>
-<figure><img src="img/C_aerial.jpg" alt="Option C aerial"><figcaption>Aerial, alley behind. White block across the street = the approved 18-unit, 4-story building at 1938–1942 Taylor, for scale.</figcaption></figure>
+<figure class="tg"><img src="img/pr_C_realphoto.jpg" data-a="img/pr_C_realphoto.jpg" data-b="img/C_street.jpg" alt="Option C on the real lot"><figcaption>On the real lot today, from the driveway (his walkthrough photo, house replaced) <button class="tbtn" onclick="tg(this)">Show true-scale model</button></figcaption></figure>
+<figure class="tg"><img src="img/pr_C_street.jpg" data-a="img/pr_C_street.jpg" data-b="img/C_street_pair.jpg" alt="Option C from Taylor St"><figcaption>From Taylor St, the approved 18-unit building on the left <button class="tbtn" onclick="tg(this)">Show true-scale model</button></figcaption></figure>
+<figure class="tg"><img src="img/pr_C_aerial.jpg" data-a="img/pr_C_aerial.jpg" data-b="img/C_aerial.jpg" alt="Option C aerial"><figcaption>Aerial, alley behind. White block across the street = the approved 18-unit, 4-story building at 1938–1942 Taylor, for scale. <button class="tbtn" onclick="tg(this)">Show true-scale model</button></figcaption></figure>
 </div>
 <div class="nums">
 <div><b>6 units</b><span>2 studios (500 sf) + 4 one-bedrooms (675 sf)</span></div>
@@ -61,8 +63,8 @@ footer{max-width:1180px;margin:auto;padding:0 20px 40px;font-size:12px;color:var
 <h2>Option D / E · Three lots assembled</h2>
 <p class="lead">1933 + 1937 + 1943 Taylor: 120 ft of frontage, 16,356 sf of land, 49,068 sf of theoretical floor area. Four stories: three floors of apartments over grade parking.</p>
 <div class="shots">
-<figure><img src="img/D_street.jpg" alt="Option D from Taylor St"><figcaption>From Taylor St</figcaption></figure>
-<figure><img src="img/D_aerial.jpg" alt="Option D aerial"><figcaption>Aerial, alley behind, roof terrace over the rear parking. Across the street: the approved 18-unit building, for scale.</figcaption></figure>
+<figure class="tg"><img src="img/pr_D_street.jpg" data-a="img/pr_D_street.jpg" data-b="img/D_street_pair.jpg" alt="Option D from Taylor St"><figcaption>From Taylor St, the approved 18-unit building on the left <button class="tbtn" onclick="tg(this)">Show true-scale model</button></figcaption></figure>
+<figure class="tg"><img src="img/pr_D_aerial.jpg" data-a="img/pr_D_aerial.jpg" data-b="img/D_aerial.jpg" alt="Option D aerial"><figcaption>Aerial, alley behind, roof terrace over the rear parking. Across the street: the approved 18-unit building, for scale. <button class="tbtn" onclick="tg(this)">Show true-scale model</button></figcaption></figure>
 </div>
 <div class="nums">
 <div><b>30 units</b><span>10 studios (500 sf) + 20 one-bedrooms (675 sf)</span></div>
@@ -73,7 +75,8 @@ footer{max-width:1180px;margin:auto;padding:0 20px 40px;font-size:12px;color:var
 <p class="note">Option E is the same assembled site, entitled and sold instead of built.</p>
 </section>
 
-<p class="note" style="margin-top:34px">Massing studies at the real lot sizes. Unit counts, floor areas, parking and setbacks are from the offering memorandum's concept screens; side setbacks, floor heights, facade and the footprint of the building across the street are approximate. Not an approved site plan.</p>
+<p class="note" style="margin-top:34px">Photoreal images are AI-finished from true-scale models; tap "Show true-scale model" to see the exact massing. Massing at the real lot sizes. Unit counts, floor areas, parking and setbacks are from the offering memorandum's concept screens; side setbacks, floor heights, facade and the footprint of the building across the street are approximate. Not an approved site plan.</p>
 </main>
 <footer>Spazzio Studio · Miami design-build</footer>
+<script>function tg(b){const i=b.closest('figure').querySelector('img');const m=i.getAttribute('src')===i.dataset.a;i.src=m?i.dataset.b:i.dataset.a;b.textContent=m?'Show photoreal':'Show true-scale model'}</script>
 </body></html>
